@@ -1,0 +1,25 @@
+{
+  "name": "pls-donate-rich-server-finder",
+  "version": "1.0.0",
+  "description": "Pls Donate Rich Server Finder — a simulated server browser demo showcasing dynamic player counts and configurable redirects.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "roblox",
+    "server-browser",
+    "demo",
+    "simulation",
+    "express"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2"
+  }
+}
